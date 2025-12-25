@@ -1,0 +1,456 @@
+[SERVER] Listening on 127.0.0.1:5005
+[CONFIG] Heartbeat timeout: 10.0s (client marked offline if no heartbeat)
+[CONFIG] Heartbeats are NOT retransmitted (lightweight design)
+[SERVER] Multi-client support enabled with 10 worker threads
+[INIT] Device 231 registered ✓
+[INIT] Device 232 registered ✓[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 231 seq=2 decrypted successfully 🔒
+[DECRYPT] Device 232 seq=2 decrypted successfully 🔒
+[DATA] Device 231 seq=2 batch=1 vals=[28.5] 🔒✓
+[DATA] Device 232 seq=2 batch=8 vals=[20.21, 28.02, 23.51]... 🔒✓
+[ACK] Sent ACK for seq=2 to device 231 ✓
+[ACK] Sent ACK for seq=2 to device 232 ✓
+[DECRYPT] Device 231 seq=3 decrypted successfully 🔒
+[DECRYPT] Device 232 seq=3 decrypted successfully 🔒[DATA] Device 231 seq=3 batch=7 vals=[27.96, 26.29, 29.95]... 🔒✓
+
+[DATA] Device 232 seq=3 batch=1 vals=[28.42] 🔒✓[ACK] Sent ACK for seq=3 to device 231 ✓
+
+[ACK] Sent ACK for seq=3 to device 232 ✓
+[DECRYPT] Device 231 seq=4 decrypted successfully 🔒
+[DECRYPT] Device 232 seq=4 decrypted successfully 🔒
+[DATA] Device 231 seq=4 batch=9 vals=[26.97, 20.88, 20.93]... 🔒✓
+[DATA] Device 232 seq=4 batch=1 vals=[26.44] 🔒✓
+[ACK] Sent ACK for seq=4 to device 231 ✓
+[ACK] Sent ACK for seq=4 to device 232 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=5 decrypted successfully 🔒
+[DATA] Device 232 seq=5 batch=4 vals=[22.58, 21.16, 24.5]... 🔒✓
+[ACK] Sent ACK for seq=5 to device 232 ✓
+[DECRYPT] Device 232 seq=6 decrypted successfully 🔒
+[DATA] Device 232 seq=6 batch=3 vals=[28.82, 28.31, 21.12] 🔒✓
+[ACK] Sent ACK for seq=6 to device 232 ✓
+[GAP] Device 231: missing seq 5 to 5
+[DECRYPT] Device 231 seq=6 decrypted successfully 🔒
+[DATA] Device 231 seq=6 batch=1 vals=[26.43] 🔒✓
+[ACK] Sent ACK for seq=6 to device 231 ✓
+[DECRYPT] Device 231 seq=5 decrypted successfully 🔒
+[DATA] Device 231 seq=5 batch=4 vals=[28.87, 27.93, 29.24]... 🔒✓
+[ACK] Sent ACK for seq=5 to device 231 ✓
+[DECRYPT] Device 232 seq=7 decrypted successfully 🔒
+[DATA] Device 232 seq=7 batch=7 vals=[27.27, 29.44, 21.61]... 🔒✓
+[ACK] Sent ACK for seq=7 to device 232 ✓[DECRYPT] Device 231 seq=7 decrypted successfully 🔒
+
+[DATA] Device 231 seq=7 batch=4 vals=[24.21, 24.67, 29.11]... 🔒✓
+[ACK] Sent ACK for seq=7 to device 231 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=8 decrypted successfully 🔒
+[DATA] Device 232 seq=8 batch=6 vals=[21.18, 26.87, 23.8]... 🔒✓
+[ACK] Sent ACK for seq=8 to device 232 ✓
+[DECRYPT] Device 231 seq=8 decrypted successfully 🔒
+[DATA] Device 231 seq=8 batch=2 vals=[26.45, 29.61] 🔒✓
+[ACK] Sent ACK for seq=8 to device 231 ✓
+[DECRYPT] Device 231 seq=7 decrypted successfully 🔒
+[DUPLICATE] Device 231 seq=7 (already processed)
+[ACK] Sent ACK for seq=7 to device 231 ✓
+[DECRYPT] Device 231 seq=9 decrypted successfully 🔒
+[DATA] Device 231 seq=9 batch=3 vals=[26.65, 21.56, 27.15] 🔒✓
+[DECRYPT] Device 232 seq=9 decrypted successfully 🔒
+[ACK] Sent ACK for seq=9 to device 231 ✓
+[DATA] Device 232 seq=9 batch=3 vals=[25.43, 26.61, 25.71] 🔒✓
+[ACK] Sent ACK for seq=9 to device 232 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 231 seq=10 decrypted successfully 🔒
+[DECRYPT] Device 232 seq=10 decrypted successfully 🔒
+[DATA] Device 231 seq=10 batch=1 vals=[25.79] 🔒✓
+[DATA] Device 232 seq=10 batch=4 vals=[28.94, 24.57, 20.34]... 🔒✓
+[ACK] Sent ACK for seq=10 to device 231 ✓
+[ACK] Sent ACK for seq=10 to device 232 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=11 decrypted successfully 🔒
+[DECRYPT] Device 231 seq=11 decrypted successfully 🔒
+[DATA] Device 232 seq=11 batch=4 vals=[22.92, 26.92, 21.41]... 🔒✓
+[DATA] Device 231 seq=11 batch=10 vals=[23.51, 25.93, 29.83]... 🔒✓
+[ACK] Sent ACK for seq=11 to device 232 ✓
+[ACK] Sent ACK for seq=11 to device 231 ✓
+[DECRYPT] Device 232 seq=12 decrypted successfully 🔒
+[DATA] Device 232 seq=12 batch=9 vals=[20.7, 28.44, 22.3]... 🔒✓
+[DECRYPT] Device 231 seq=12 decrypted successfully 🔒
+[ACK] Sent ACK for seq=12 to device 232 ✓
+[DATA] Device 231 seq=12 batch=6 vals=[22.15, 24.82, 28.57]... 🔒✓
+[ACK] Sent ACK for seq=12 to device 231 ✓
+[DECRYPT] Device 232 seq=13 decrypted successfully 🔒
+[DATA] Device 232 seq=13 batch=2 vals=[20.91, 21.36] 🔒✓
+[DECRYPT] Device 231 seq=13 decrypted successfully 🔒
+[ACK] Sent ACK for seq=13 to device 232 ✓
+[DATA] Device 231 seq=13 batch=10 vals=[28.64, 24.14, 24.46]... 🔒✓
+[ACK] Sent ACK for seq=13 to device 231 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=14 decrypted successfully 🔒
+[DATA] Device 232 seq=14 batch=2 vals=[25.57, 27.76] 🔒✓
+[ACK] Sent ACK for seq=14 to device 232 ✓
+[DECRYPT] Device 231 seq=14 decrypted successfully 🔒
+[DATA] Device 231 seq=14 batch=8 vals=[25.29, 20.47, 21.81]... 🔒✓
+[ACK] Sent ACK for seq=14 to device 231 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 232 seq=15 decrypted successfully 🔒
+[DATA] Device 232 seq=15 batch=7 vals=[25.75, 22.76, 26.68]... 🔒✓
+[ACK] Sent ACK for seq=15 to device 232 ✓
+[DECRYPT] Device 231 seq=15 decrypted successfully 🔒
+[DATA] Device 231 seq=15 batch=1 vals=[25.91] 🔒✓
+[ACK] Sent ACK for seq=15 to device 231 ✓
+[DECRYPT] Device 232 seq=16 decrypted successfully 🔒
+[DATA] Device 232 seq=16 batch=8 vals=[27.14, 24.0, 25.17]... 🔒✓
+[ACK] Sent ACK for seq=16 to device 232 ✓
+[DECRYPT] Device 231 seq=16 decrypted successfully 🔒
+[DATA] Device 231 seq=16 batch=5 vals=[24.2, 21.24, 23.71]... 🔒✓
+[ACK] Sent ACK for seq=16 to device 231 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 231 seq=17 decrypted successfully 🔒
+[DATA] Device 231 seq=17 batch=3 vals=[24.02, 23.35, 24.03] 🔒✓
+[ACK] Sent ACK for seq=17 to device 231 ✓
+[DECRYPT] Device 231 seq=16 decrypted successfully 🔒
+[DUPLICATE] Device 231 seq=16 (already processed)
+[ACK] Sent ACK for seq=16 to device 231 ✓
+[GAP] Device 232: missing seq 17 to 17
+[DECRYPT] Device 232 seq=18 decrypted successfully 🔒
+[DATA] Device 232 seq=18 batch=2 vals=[27.4, 25.22] 🔒✓
+[DECRYPT] Device 231 seq=18 decrypted successfully 🔒
+[ACK] Sent ACK for seq=18 to device 232 ✓
+[DATA] Device 231 seq=18 batch=9 vals=[22.25, 27.34, 27.07]... 🔒✓
+[ACK] Sent ACK for seq=18 to device 231 ✓
+[DECRYPT] Device 232 seq=17 decrypted successfully 🔒
+[DATA] Device 232 seq=17 batch=3 vals=[29.92, 23.97, 27.68] 🔒✓
+[ACK] Sent ACK for seq=17 to device 232 ✓
+[DECRYPT] Device 232 seq=19 decrypted successfully 🔒
+[DATA] Device 232 seq=19 batch=8 vals=[26.65, 26.17, 22.76]... 🔒✓
+[ACK] Sent ACK for seq=19 to device 232 ✓
+[DECRYPT] Device 231 seq=19 decrypted successfully 🔒
+[DATA] Device 231 seq=19 batch=4 vals=[26.16, 25.17, 27.42]... 🔒✓
+[ACK] Sent ACK for seq=19 to device 231 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=20 decrypted successfully 🔒
+[DATA] Device 232 seq=20 batch=8 vals=[25.69, 27.99, 24.28]... 🔒✓
+[ACK] Sent ACK for seq=20 to device 232 ✓
+[DECRYPT] Device 231 seq=20 decrypted successfully 🔒
+[DATA] Device 231 seq=20 batch=4 vals=[26.8, 28.36, 27.39]... 🔒✓
+[ACK] Sent ACK for seq=20 to device 231 ✓
+[DECRYPT] Device 232 seq=21 decrypted successfully 🔒
+[DATA] Device 232 seq=21 batch=8 vals=[29.09, 25.67, 29.94]... 🔒✓
+[ACK] Sent ACK for seq=21 to device 232 ✓[DECRYPT] Device 231 seq=21 decrypted successfully 🔒
+
+[DATA] Device 231 seq=21 batch=4 vals=[28.1, 28.54, 24.75]... 🔒✓
+[ACK] Sent ACK for seq=21 to device 231 ✓
+[DECRYPT] Device 231 seq=20 decrypted successfully 🔒
+[DUPLICATE] Device 231 seq=20 (already processed)
+[ACK] Sent ACK for seq=20 to device 231 ✓
+[DECRYPT] Device 232 seq=22 decrypted successfully 🔒
+[DATA] Device 232 seq=22 batch=10 vals=[27.12, 24.4, 24.92]... 🔒✓
+[ACK] Sent ACK for seq=22 to device 232 ✓
+[DECRYPT] Device 231 seq=22 decrypted successfully 🔒
+[DATA] Device 231 seq=22 batch=2 vals=[23.27, 24.39] 🔒✓
+[ACK] Sent ACK for seq=22 to device 231 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=23 decrypted successfully 🔒
+[DATA] Device 232 seq=23 batch=10 vals=[29.87, 25.93, 28.47]... 🔒✓
+[ACK] Sent ACK for seq=23 to device 232 ✓
+[DECRYPT] Device 231 seq=23 decrypted successfully 🔒
+[DATA] Device 231 seq=23 batch=4 vals=[22.99, 20.41, 28.93]... 🔒✓
+[ACK] Sent ACK for seq=23 to device 231 ✓
+[DECRYPT] Device 231 seq=24 decrypted successfully 🔒
+[DATA] Device 231 seq=24 batch=7 vals=[27.2, 20.1, 25.52]... 🔒✓
+[ACK] Sent ACK for seq=24 to device 231 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[GAP] Device 232: missing seq 24 to 24
+[DECRYPT] Device 232 seq=25 decrypted successfully 🔒
+[DATA] Device 232 seq=25 batch=10 vals=[25.35, 20.78, 28.09]... 🔒✓
+[ACK] Sent ACK for seq=25 to device 232 ✓
+[DECRYPT] Device 231 seq=25 decrypted successfully 🔒
+[DATA] Device 231 seq=25 batch=8 vals=[20.48, 22.87, 30.0]... 🔒✓
+[ACK] Sent ACK for seq=25 to device 231 ✓
+[DECRYPT] Device 232 seq=24 decrypted successfully 🔒
+[DATA] Device 232 seq=24 batch=1 vals=[21.06] 🔒✓
+[ACK] Sent ACK for seq=24 to device 232 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=26 decrypted successfully 🔒
+[DATA] Device 232 seq=26 batch=2 vals=[24.17, 25.79] 🔒✓
+[ACK] Sent ACK for seq=26 to device 232 ✓
+[DECRYPT] Device 231 seq=26 decrypted successfully 🔒
+[DATA] Device 231 seq=26 batch=7 vals=[29.48, 28.6, 20.91]... 🔒✓
+[ACK] Sent ACK for seq=26 to device 231 ✓
+[DECRYPT] Device 232 seq=27 decrypted successfully 🔒
+[DATA] Device 232 seq=27 batch=3 vals=[21.18, 20.33, 24.59] 🔒✓
+[ACK] Sent ACK for seq=27 to device 232 ✓
+[DECRYPT] Device 231 seq=27 decrypted successfully 🔒
+[DATA] Device 231 seq=27 batch=3 vals=[26.64, 22.66, 21.41] 🔒✓
+[ACK] Sent ACK for seq=27 to device 231 ✓
+[DECRYPT] Device 232 seq=28 decrypted successfully 🔒
+[DATA] Device 232 seq=28 batch=1 vals=[28.6] 🔒✓
+[ACK] Sent ACK for seq=28 to device 232 ✓
+[DECRYPT] Device 231 seq=28 decrypted successfully 🔒
+[DATA] Device 231 seq=28 batch=9 vals=[21.87, 28.74, 21.09]... 🔒✓
+[ACK] Sent ACK for seq=28 to device 231 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=29 decrypted successfully 🔒
+[DATA] Device 232 seq=29 batch=4 vals=[25.06, 28.97, 22.29]... 🔒✓
+[ACK] Sent ACK for seq=29 to device 232 ✓
+[DECRYPT] Device 231 seq=29 decrypted successfully 🔒
+[DATA] Device 231 seq=29 batch=5 vals=[20.36, 24.19, 27.44]... 🔒✓
+[ACK] Sent ACK for seq=29 to device 231 ✓
+[DECRYPT] Device 232 seq=30 decrypted successfully 🔒
+[DATA] Device 232 seq=30 batch=9 vals=[25.23, 28.19, 29.22]... 🔒✓
+[ACK] Sent ACK for seq=30 to device 232 ✓
+[DECRYPT] Device 231 seq=30 decrypted successfully 🔒
+[DATA] Device 231 seq=30 batch=3 vals=[20.98, 22.31, 28.02] 🔒✓
+[ACK] Sent ACK for seq=30 to device 231 ✓
+[DECRYPT] Device 232 seq=31 decrypted successfully 🔒
+[DATA] Device 232 seq=31 batch=10 vals=[29.94, 20.31, 20.29]... 🔒✓
+[ACK] Sent ACK for seq=31 to device 232 ✓
+[DECRYPT] Device 231 seq=31 decrypted successfully 🔒
+[DATA] Device 231 seq=31 batch=6 vals=[29.7, 25.49, 27.25]... 🔒✓
+[ACK] Sent ACK for seq=31 to device 231 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=32 decrypted successfully 🔒
+[DATA] Device 232 seq=32 batch=6 vals=[25.5, 21.66, 21.48]... 🔒✓
+[ACK] Sent ACK for seq=32 to device 232 ✓
+[DECRYPT] Device 231 seq=32 decrypted successfully 🔒
+[DATA] Device 231 seq=32 batch=10 vals=[26.33, 24.34, 25.26]... 🔒✓
+[ACK] Sent ACK for seq=32 to device 231 ✓
+[DECRYPT] Device 232 seq=33 decrypted successfully 🔒
+[DATA] Device 232 seq=33 batch=1 vals=[20.22] 🔒✓
+[ACK] Sent ACK for seq=33 to device 232 ✓
+[DECRYPT] Device 231 seq=33 decrypted successfully 🔒
+[DATA] Device 231 seq=33 batch=6 vals=[28.0, 23.86, 29.15]... 🔒✓
+[ACK] Sent ACK for seq=33 to device 231 ✓
+[DECRYPT] Device 232 seq=34 decrypted successfully 🔒
+[DATA] Device 232 seq=34 batch=5 vals=[20.41, 27.99, 27.09]... 🔒✓
+[ACK] Sent ACK for seq=34 to device 232 ✓
+[DECRYPT] Device 231 seq=34 decrypted successfully 🔒
+[DATA] Device 231 seq=34 batch=10 vals=[22.49, 25.57, 26.75]... 🔒✓
+[ACK] Sent ACK for seq=34 to device 231 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=35 decrypted successfully 🔒
+[DATA] Device 232 seq=35 batch=3 vals=[29.04, 24.51, 24.15] 🔒✓
+[ACK] Sent ACK for seq=35 to device 232 ✓
+[DECRYPT] Device 231 seq=35 decrypted successfully 🔒
+[DATA] Device 231 seq=35 batch=7 vals=[29.46, 28.29, 21.29]... 🔒✓
+[ACK] Sent ACK for seq=35 to device 231 ✓
+[DECRYPT] Device 232 seq=36 decrypted successfully 🔒
+[DATA] Device 232 seq=36 batch=6 vals=[26.44, 21.68, 20.59]... 🔒✓
+[ACK] Sent ACK for seq=36 to device 232 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 232 seq=37 decrypted successfully 🔒
+[DATA] Device 232 seq=37 batch=10 vals=[24.93, 24.63, 25.74]... 🔒✓
+[ACK] Sent ACK for seq=37 to device 232 ✓
+[GAP] Device 231: missing seq 36 to 36
+[DECRYPT] Device 231 seq=37 decrypted successfully 🔒
+[DATA] Device 231 seq=37 batch=1 vals=[20.79] 🔒✓
+[ACK] Sent ACK for seq=37 to device 231 ✓
+[DECRYPT] Device 231 seq=36 decrypted successfully 🔒
+[DATA] Device 231 seq=36 batch=3 vals=[22.42, 24.61, 21.9] 🔒✓
+[ACK] Sent ACK for seq=36 to device 231 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=38 decrypted successfully 🔒
+[DATA] Device 232 seq=38 batch=10 vals=[29.13, 24.18, 28.06]... 🔒✓
+[ACK] Sent ACK for seq=38 to device 232 ✓
+[DECRYPT] Device 231 seq=38 decrypted successfully 🔒
+[DATA] Device 231 seq=38 batch=8 vals=[29.27, 20.92, 29.5]... 🔒✓
+[ACK] Sent ACK for seq=38 to device 231 ✓
+[DECRYPT] Device 231 seq=37 decrypted successfully 🔒
+[DUPLICATE] Device 231 seq=37 (already processed)
+[ACK] Sent ACK for seq=37 to device 231 ✓
+[DECRYPT] Device 232 seq=39 decrypted successfully 🔒
+[DATA] Device 232 seq=39 batch=1 vals=[28.1] 🔒✓
+[ACK] Sent ACK for seq=39 to device 232 ✓
+[DECRYPT] Device 231 seq=39 decrypted successfully 🔒
+[DATA] Device 231 seq=39 batch=7 vals=[24.02, 26.48, 23.88]... 🔒✓
+[ACK] Sent ACK for seq=39 to device 231 ✓
+[DECRYPT] Device 232 seq=40 decrypted successfully 🔒
+[DATA] Device 232 seq=40 batch=4 vals=[22.58, 26.54, 23.9]... 🔒✓
+[DECRYPT] Device 231 seq=40 decrypted successfully 🔒
+[ACK] Sent ACK for seq=40 to device 232 ✓
+[DATA] Device 231 seq=40 batch=2 vals=[29.87, 28.21] 🔒✓
+[ACK] Sent ACK for seq=40 to device 231 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 232 seq=41 decrypted successfully 🔒
+[DATA] Device 232 seq=41 batch=1 vals=[25.59] 🔒✓
+[ACK] Sent ACK for seq=41 to device 232 ✓
+[DECRYPT] Device 231 seq=41 decrypted successfully 🔒
+[DATA] Device 231 seq=41 batch=9 vals=[25.06, 21.15, 20.79]... 🔒✓
+[ACK] Sent ACK for seq=41 to device 231 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 231 seq=42 decrypted successfully 🔒
+[DECRYPT] Device 232 seq=42 decrypted successfully 🔒
+[DATA] Device 231 seq=42 batch=9 vals=[21.21, 28.44, 26.69]... 🔒✓
+[DATA] Device 232 seq=42 batch=2 vals=[24.48, 21.47] 🔒✓
+[ACK] Sent ACK for seq=42 to device 231 ✓
+[ACK] Sent ACK for seq=42 to device 232 ✓
+[DECRYPT] Device 231 seq=43 decrypted successfully 🔒
+[DATA] Device 231 seq=43 batch=4 vals=[22.28, 25.45, 20.49]... 🔒✓
+[DECRYPT] Device 232 seq=43 decrypted successfully 🔒
+[ACK] Sent ACK for seq=43 to device 231 ✓
+[DATA] Device 232 seq=43 batch=10 vals=[26.58, 30.0, 20.5]... 🔒✓
+[ACK] Sent ACK for seq=43 to device 232 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 231 seq=44 decrypted successfully 🔒
+[DATA] Device 231 seq=44 batch=10 vals=[23.8, 26.68, 20.3]... 🔒✓
+[ACK] Sent ACK for seq=44 to device 231 ✓
+[DECRYPT] Device 232 seq=44 decrypted successfully 🔒
+[DATA] Device 232 seq=44 batch=3 vals=[21.67, 28.97, 23.27] 🔒✓
+[ACK] Sent ACK for seq=44 to device 232 ✓
+[DECRYPT] Device 231 seq=45 decrypted successfully 🔒
+[DATA] Device 231 seq=45 batch=7 vals=[22.15, 26.01, 29.77]... 🔒✓
+[ACK] Sent ACK for seq=45 to device 231 ✓[DECRYPT] Device 232 seq=45 decrypted successfully 🔒
+
+[DATA] Device 232 seq=45 batch=8 vals=[28.47, 20.34, 29.14]... 🔒✓
+[ACK] Sent ACK for seq=45 to device 232 ✓
+[DECRYPT] Device 231 seq=46 decrypted successfully 🔒
+[DATA] Device 231 seq=46 batch=5 vals=[25.43, 25.08, 23.54]... 🔒✓
+[ACK] Sent ACK for seq=46 to device 231 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 231 seq=47 decrypted successfully 🔒
+[DATA] Device 231 seq=47 batch=9 vals=[24.17, 24.64, 21.86]... 🔒✓
+[GAP] Device 232: missing seq 46 to 46
+[ACK] Sent ACK for seq=47 to device 231 ✓
+[DECRYPT] Device 232 seq=47 decrypted successfully 🔒
+[DATA] Device 232 seq=47 batch=5 vals=[21.38, 26.79, 26.54]... 🔒✓
+[ACK] Sent ACK for seq=47 to device 232 ✓
+[DECRYPT] Device 231 seq=48 decrypted successfully 🔒
+[DATA] Device 231 seq=48 batch=8 vals=[27.79, 25.28, 21.55]... 🔒✓
+[DECRYPT] Device 232 seq=48 decrypted successfully 🔒[ACK] Sent ACK for seq=48 to device 231 ✓
+
+[DATA] Device 232 seq=48 batch=8 vals=[29.58, 21.1, 29.39]... 🔒✓
+[ACK] Sent ACK for seq=48 to device 232 ✓
+[DECRYPT] Device 231 seq=47 decrypted successfully 🔒
+[DUPLICATE] Device 231 seq=47 (already processed)
+[ACK] Sent ACK for seq=47 to device 231 ✓
+[DECRYPT] Device 231 seq=49 decrypted successfully 🔒
+[DATA] Device 231 seq=49 batch=8 vals=[20.79, 28.33, 20.33]... 🔒✓[DECRYPT] Device 232 seq=49 decrypted successfully 🔒
+
+[DATA] Device 232 seq=49 batch=4 vals=[28.65, 22.91, 20.73]... 🔒✓
+[ACK] Sent ACK for seq=49 to device 231 ✓
+[ACK] Sent ACK for seq=49 to device 232 ✓
+[DECRYPT] Device 232 seq=48 decrypted successfully 🔒
+[DUPLICATE] Device 232 seq=48 (already processed)
+[ACK] Sent ACK for seq=48 to device 232 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 231 seq=50 decrypted successfully 🔒
+[DATA] Device 231 seq=50 batch=7 vals=[26.41, 24.47, 27.65]... 🔒✓
+[DECRYPT] Device 232 seq=50 decrypted successfully 🔒
+[ACK] Sent ACK for seq=50 to device 231 ✓
+[DATA] Device 232 seq=50 batch=5 vals=[22.97, 20.55, 23.14]... 🔒✓
+[ACK] Sent ACK for seq=50 to device 232 ✓
+[DECRYPT] Device 231 seq=51 decrypted successfully 🔒
+[DATA] Device 231 seq=51 batch=5 vals=[21.53, 24.57, 22.08]... 🔒✓
+[ACK] Sent ACK for seq=51 to device 231 ✓[DECRYPT] Device 232 seq=51 decrypted successfully 🔒
+
+[DATA] Device 232 seq=51 batch=1 vals=[22.8] 🔒✓
+[ACK] Sent ACK for seq=51 to device 232 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 231 seq=52 decrypted successfully 🔒
+[DATA] Device 231 seq=52 batch=5 vals=[25.07, 22.16, 24.57]... 🔒✓
+[DECRYPT] Device 232 seq=52 decrypted successfully 🔒[ACK] Sent ACK for seq=52 to device 231 ✓
+
+[DATA] Device 232 seq=52 batch=4 vals=[22.72, 21.48, 22.0]... 🔒✓
+[ACK] Sent ACK for seq=52 to device 232 ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 231 seq=53 decrypted successfully 🔒
+[DECRYPT] Device 232 seq=53 decrypted successfully 🔒
+[DATA] Device 231 seq=53 batch=10 vals=[25.18, 27.4, 27.11]... 🔒✓
+[DATA] Device 232 seq=53 batch=7 vals=[21.88, 26.6, 20.93]... 🔒✓
+[ACK] Sent ACK for seq=53 to device 231 ✓
+[ACK] Sent ACK for seq=53 to device 232 ✓
+[DECRYPT] Device 231 seq=54 decrypted successfully 🔒
+[DATA] Device 231 seq=54 batch=8 vals=[27.95, 20.27, 27.33]... 🔒✓
+[ACK] Sent ACK for seq=54 to device 231 ✓
+[DECRYPT] Device 232 seq=54 decrypted successfully 🔒
+[DATA] Device 232 seq=54 batch=8 vals=[21.71, 20.54, 21.62]... 🔒✓
+[ACK] Sent ACK for seq=54 to device 232 ✓
+[DECRYPT] Device 231 seq=55 decrypted successfully 🔒
+[DATA] Device 231 seq=55 batch=3 vals=[24.22, 24.41, 24.82] 🔒✓
+[ACK] Sent ACK for seq=55 to device 231 ✓
+[DECRYPT] Device 232 seq=55 decrypted successfully 🔒
+[DATA] Device 232 seq=55 batch=9 vals=[25.54, 23.96, 29.78]... 🔒✓
+[ACK] Sent ACK for seq=55 to device 232 ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 231 seq=56 decrypted successfully 🔒
+[DATA] Device 231 seq=56 batch=7 vals=[20.99, 23.68, 29.8]... 🔒✓
+[ACK] Sent ACK for seq=56 to device 231 ✓
+[DECRYPT] Device 232 seq=56 decrypted successfully 🔒
+[DATA] Device 232 seq=56 batch=2 vals=[28.05, 20.53] 🔒✓
+[ACK] Sent ACK for seq=56 to device 232 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 231 seq=57 decrypted successfully 🔒
+[DATA] Device 231 seq=57 batch=8 vals=[21.08, 28.17, 26.95]... 🔒✓
+[DECRYPT] Device 232 seq=57 decrypted successfully 🔒
+[ACK] Sent ACK for seq=57 to device 231 ✓
+[DATA] Device 232 seq=57 batch=10 vals=[20.96, 27.12, 24.62]... 🔒✓
+[ACK] Sent ACK for seq=57 to device 232 ✓
+[DECRYPT] Device 231 seq=58 decrypted successfully 🔒
+[DATA] Device 231 seq=58 batch=1 vals=[26.39] 🔒✓
+[ACK] Sent ACK for seq=58 to device 231 ✓
+[DECRYPT] Device 232 seq=58 decrypted successfully 🔒
+[DATA] Device 232 seq=58 batch=2 vals=[25.6, 23.69] 🔒✓
+[ACK] Sent ACK for seq=58 to device 232 ✓
+[HEARTBEAT] Device 232 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 231 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 231 seq=59 decrypted successfully 🔒
+[DATA] Device 231 seq=59 batch=10 vals=[29.34, 20.74, 27.74]... 🔒✓
+[ACK] Sent ACK for seq=59 to device 231 ✓
+[DECRYPT] Device 232 seq=59 decrypted successfully 🔒
+[DATA] Device 232 seq=59 batch=1 vals=[24.74] 🔒✓
+[ACK] Sent ACK for seq=59 to device 232 ✓
+[DECRYPT] Device 231 seq=60 decrypted successfully 🔒
+[DATA] Device 231 seq=60 batch=7 vals=[25.76, 28.09, 22.41]... 🔒✓
+[ACK] Sent ACK for seq=60 to device 231 ✓
+[DECRYPT] Device 232 seq=60 decrypted successfully 🔒
+[DATA] Device 232 seq=60 batch=10 vals=[22.05, 23.33, 22.65]... 🔒✓
+[ACK] Sent ACK for seq=60 to device 232 ✓
+[DECRYPT] Device 231 seq=61 decrypted successfully 🔒
+[DATA] Device 231 seq=61 batch=7 vals=[23.21, 24.16, 27.33]... 🔒✓
+[ACK] Sent ACK for seq=61 to device 231 ✓
+[DECRYPT] Device 232 seq=61 decrypted successfully 🔒
+[DATA] Device 232 seq=61 batch=7 vals=[29.21, 24.66, 21.88]... 🔒✓
+[ACK] Sent ACK for seq=61 to device 232 ✓
+
+[SERVER] Shutting down...
+
+=== Server Statistics ===
+Total packets received: 164
+Unique data packets: 119
+Data packets (including duplicates): 125
+Heartbeats received: 37
+Data duplicates: 6
+Heartbeat duplicates (should be 0 now): 0
+Gaps detected: 5
+ACKs sent: 119
+ACKs resent (due to ACK loss): 6
+Checksum successes: 164
+Checksum failures: 0
+Decrypted packets: 125
+Decryption failures: 0
+Final client status: 2 online, 0 offline
+Duplicate rate: 4.80%
+Checksum success rate: 100.0%
+Decryption success rate: 100.0%
+[SORT] Created server_log_sorted.csv with 164 packets.

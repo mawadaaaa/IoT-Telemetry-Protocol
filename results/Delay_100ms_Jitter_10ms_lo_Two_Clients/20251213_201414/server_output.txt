@@ -1,0 +1,441 @@
+[SERVER] Listening on 127.0.0.1:5005
+[CONFIG] Heartbeat timeout: 10.0s (client marked offline if no heartbeat)
+[CONFIG] Heartbeats are NOT retransmitted (lightweight design)
+[SERVER] Multi-client support enabled with 10 worker threads
+[INIT] Device 22 registered ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=2 decrypted successfully 🔒
+[DATA] Device 22 seq=2 batch=8 vals=[20.31, 24.07, 22.27]... 🔒✓
+[ACK] Sent ACK for seq=2 to device 22 ✓
+[INIT] Device 23 registered ✓
+[DECRYPT] Device 23 seq=2 decrypted successfully 🔒
+[DATA] Device 23 seq=2 batch=10 vals=[28.17, 27.59, 29.44]... 🔒✓
+[ACK] Sent ACK for seq=2 to device 23 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=3 decrypted successfully 🔒
+[DATA] Device 22 seq=3 batch=8 vals=[20.31, 27.61, 22.64]... 🔒✓
+[ACK] Sent ACK for seq=3 to device 22 ✓
+[DECRYPT] Device 23 seq=3 decrypted successfully 🔒
+[DATA] Device 23 seq=3 batch=3 vals=[26.76, 23.82, 28.41] 🔒✓
+[ACK] Sent ACK for seq=3 to device 23 ✓
+[DECRYPT] Device 22 seq=4 decrypted successfully 🔒
+[DATA] Device 22 seq=4 batch=4 vals=[26.12, 20.07, 24.62]... 🔒✓
+[ACK] Sent ACK for seq=4 to device 22 ✓
+[DECRYPT] Device 23 seq=4 decrypted successfully 🔒
+[DATA] Device 23 seq=4 batch=7 vals=[20.04, 29.99, 28.2]... 🔒✓
+[ACK] Sent ACK for seq=4 to device 23 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 23 seq=5 decrypted successfully 🔒
+[DATA] Device 23 seq=5 batch=4 vals=[21.25, 28.45, 24.83]... 🔒✓
+[ACK] Sent ACK for seq=5 to device 23 ✓
+[DECRYPT] Device 22 seq=5 decrypted successfully 🔒
+[DATA] Device 22 seq=5 batch=1 vals=[28.94] 🔒✓
+[ACK] Sent ACK for seq=5 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=6 decrypted successfully 🔒
+[DATA] Device 22 seq=6 batch=1 vals=[26.39] 🔒✓
+[ACK] Sent ACK for seq=6 to device 22 ✓
+[DECRYPT] Device 23 seq=6 decrypted successfully 🔒
+[DATA] Device 23 seq=6 batch=8 vals=[29.94, 26.42, 21.18]... 🔒✓
+[ACK] Sent ACK for seq=6 to device 23 ✓
+[DECRYPT] Device 23 seq=7 decrypted successfully 🔒
+[DATA] Device 23 seq=7 batch=1 vals=[28.93] 🔒✓
+[ACK] Sent ACK for seq=7 to device 23 ✓
+[DECRYPT] Device 22 seq=7 decrypted successfully 🔒
+[DATA] Device 22 seq=7 batch=7 vals=[29.22, 20.89, 20.6]... 🔒✓
+[ACK] Sent ACK for seq=7 to device 22 ✓
+[DECRYPT] Device 22 seq=8 decrypted successfully 🔒
+[DATA] Device 22 seq=8 batch=10 vals=[21.75, 24.98, 20.95]... 🔒✓
+[ACK] Sent ACK for seq=8 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=8 decrypted successfully 🔒
+[DATA] Device 23 seq=8 batch=9 vals=[28.57, 28.5, 20.71]... 🔒✓
+[ACK] Sent ACK for seq=8 to device 23 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=9 decrypted successfully 🔒
+[DATA] Device 22 seq=9 batch=4 vals=[24.35, 22.71, 29.12]... 🔒✓
+[ACK] Sent ACK for seq=9 to device 22 ✓
+[DECRYPT] Device 23 seq=9 decrypted successfully 🔒
+[DATA] Device 23 seq=9 batch=7 vals=[27.78, 29.99, 22.43]... 🔒✓
+[ACK] Sent ACK for seq=9 to device 23 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 22 seq=10 decrypted successfully 🔒
+[DATA] Device 22 seq=10 batch=5 vals=[29.66, 29.44, 26.94]... 🔒✓
+[ACK] Sent ACK for seq=10 to device 22 ✓
+[DECRYPT] Device 23 seq=10 decrypted successfully 🔒
+[DATA] Device 23 seq=10 batch=9 vals=[21.6, 29.47, 20.04]... 🔒✓
+[ACK] Sent ACK for seq=10 to device 23 ✓
+[DECRYPT] Device 22 seq=11 decrypted successfully 🔒
+[DATA] Device 22 seq=11 batch=6 vals=[28.69, 28.07, 27.96]... 🔒✓
+[ACK] Sent ACK for seq=11 to device 22 ✓
+[DECRYPT] Device 23 seq=11 decrypted successfully 🔒
+[DATA] Device 23 seq=11 batch=7 vals=[24.93, 26.97, 26.27]... 🔒✓
+[ACK] Sent ACK for seq=11 to device 23 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=12 decrypted successfully 🔒
+[DATA] Device 22 seq=12 batch=4 vals=[21.4, 26.15, 28.62]... 🔒✓
+[ACK] Sent ACK for seq=12 to device 22 ✓
+[DECRYPT] Device 23 seq=12 decrypted successfully 🔒
+[DATA] Device 23 seq=12 batch=4 vals=[25.05, 21.44, 21.26]... 🔒✓
+[ACK] Sent ACK for seq=12 to device 23 ✓
+[DECRYPT] Device 22 seq=13 decrypted successfully 🔒
+[DATA] Device 22 seq=13 batch=1 vals=[27.55] 🔒✓
+[ACK] Sent ACK for seq=13 to device 22 ✓
+[DECRYPT] Device 23 seq=13 decrypted successfully 🔒
+[DATA] Device 23 seq=13 batch=2 vals=[24.56, 26.67] 🔒✓
+[ACK] Sent ACK for seq=13 to device 23 ✓
+[DECRYPT] Device 22 seq=14 decrypted successfully 🔒
+[DATA] Device 22 seq=14 batch=2 vals=[29.81, 21.07] 🔒✓
+[ACK] Sent ACK for seq=14 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=14 decrypted successfully 🔒
+[DATA] Device 23 seq=14 batch=5 vals=[25.95, 29.4, 23.4]... 🔒✓
+[ACK] Sent ACK for seq=14 to device 23 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 22 seq=15 decrypted successfully 🔒
+[DATA] Device 22 seq=15 batch=4 vals=[21.3, 26.13, 28.68]... 🔒✓
+[ACK] Sent ACK for seq=15 to device 22 ✓
+[DECRYPT] Device 23 seq=15 decrypted successfully 🔒
+[DATA] Device 23 seq=15 batch=8 vals=[25.37, 26.0, 20.51]... 🔒✓
+[ACK] Sent ACK for seq=15 to device 23 ✓
+[DECRYPT] Device 22 seq=16 decrypted successfully 🔒
+[DATA] Device 22 seq=16 batch=1 vals=[24.22] 🔒✓
+[DECRYPT] Device 23 seq=16 decrypted successfully 🔒
+[DATA] Device 23 seq=16 batch=2 vals=[27.2, 26.35] 🔒✓
+[ACK] Sent ACK for seq=16 to device 22 ✓
+[ACK] Sent ACK for seq=16 to device 23 ✓
+[DECRYPT] Device 22 seq=17 decrypted successfully 🔒
+[DATA] Device 22 seq=17 batch=1 vals=[20.89] 🔒✓
+[ACK] Sent ACK for seq=17 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=17 decrypted successfully 🔒
+[DATA] Device 23 seq=17 batch=5 vals=[21.4, 28.46, 26.81]... 🔒✓
+[ACK] Sent ACK for seq=17 to device 23 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=18 decrypted successfully 🔒
+[DATA] Device 22 seq=18 batch=3 vals=[20.67, 20.53, 26.37] 🔒✓
+[ACK] Sent ACK for seq=18 to device 22 ✓
+[DECRYPT] Device 23 seq=18 decrypted successfully 🔒
+[DATA] Device 23 seq=18 batch=10 vals=[28.82, 25.39, 22.88]... 🔒✓
+[ACK] Sent ACK for seq=18 to device 23 ✓
+[DECRYPT] Device 23 seq=19 decrypted successfully 🔒
+[DATA] Device 23 seq=19 batch=5 vals=[28.08, 22.55, 25.73]... 🔒✓
+[ACK] Sent ACK for seq=19 to device 23 ✓
+[DECRYPT] Device 22 seq=19 decrypted successfully 🔒
+[DATA] Device 22 seq=19 batch=1 vals=[22.45] 🔒✓
+[ACK] Sent ACK for seq=19 to device 22 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 22 seq=20 decrypted successfully 🔒
+[DATA] Device 22 seq=20 batch=10 vals=[28.83, 29.4, 27.0]... 🔒✓
+[ACK] Sent ACK for seq=20 to device 22 ✓
+[DECRYPT] Device 23 seq=20 decrypted successfully 🔒
+[DATA] Device 23 seq=20 batch=8 vals=[29.87, 26.35, 24.62]... 🔒✓
+[ACK] Sent ACK for seq=20 to device 23 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=21 decrypted successfully 🔒
+[DATA] Device 22 seq=21 batch=8 vals=[25.18, 20.99, 20.59]... 🔒✓
+[ACK] Sent ACK for seq=21 to device 22 ✓
+[DECRYPT] Device 23 seq=21 decrypted successfully 🔒
+[DATA] Device 23 seq=21 batch=4 vals=[23.17, 29.6, 20.83]... 🔒✓
+[ACK] Sent ACK for seq=21 to device 23 ✓
+[DECRYPT] Device 22 seq=22 decrypted successfully 🔒
+[DATA] Device 22 seq=22 batch=5 vals=[20.64, 24.1, 25.81]... 🔒✓
+[ACK] Sent ACK for seq=22 to device 22 ✓
+[DECRYPT] Device 23 seq=22 decrypted successfully 🔒
+[DATA] Device 23 seq=22 batch=7 vals=[27.24, 28.64, 21.22]... 🔒✓
+[ACK] Sent ACK for seq=22 to device 23 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=23 decrypted successfully 🔒
+[DATA] Device 22 seq=23 batch=5 vals=[27.0, 23.9, 28.47]... 🔒✓
+[ACK] Sent ACK for seq=23 to device 22 ✓
+[DECRYPT] Device 23 seq=23 decrypted successfully 🔒
+[DATA] Device 23 seq=23 batch=8 vals=[28.78, 22.68, 27.79]... 🔒✓
+[ACK] Sent ACK for seq=23 to device 23 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=24 decrypted successfully 🔒
+[DATA] Device 23 seq=24 batch=6 vals=[24.48, 23.57, 27.48]... 🔒✓
+[ACK] Sent ACK for seq=24 to device 23 ✓
+[DECRYPT] Device 22 seq=24 decrypted successfully 🔒
+[DATA] Device 22 seq=24 batch=7 vals=[26.02, 22.69, 22.89]... 🔒✓
+[ACK] Sent ACK for seq=24 to device 22 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 22 seq=25 decrypted successfully 🔒
+[DATA] Device 22 seq=25 batch=10 vals=[21.51, 29.02, 24.77]... 🔒✓
+[ACK] Sent ACK for seq=25 to device 22 ✓
+[DECRYPT] Device 23 seq=25 decrypted successfully 🔒
+[DATA] Device 23 seq=25 batch=3 vals=[26.34, 28.06, 25.15] 🔒✓
+[ACK] Sent ACK for seq=25 to device 23 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=26 decrypted successfully 🔒
+[DATA] Device 23 seq=26 batch=10 vals=[21.25, 28.95, 29.35]... 🔒✓
+[ACK] Sent ACK for seq=26 to device 23 ✓
+[DECRYPT] Device 22 seq=26 decrypted successfully 🔒
+[DATA] Device 22 seq=26 batch=5 vals=[23.57, 26.66, 27.81]... 🔒✓
+[ACK] Sent ACK for seq=26 to device 22 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=27 decrypted successfully 🔒
+[DATA] Device 23 seq=27 batch=1 vals=[25.34] 🔒✓
+[ACK] Sent ACK for seq=27 to device 23 ✓
+[DECRYPT] Device 22 seq=27 decrypted successfully 🔒
+[DATA] Device 22 seq=27 batch=8 vals=[24.41, 27.01, 23.51]... 🔒✓
+[ACK] Sent ACK for seq=27 to device 22 ✓
+[DECRYPT] Device 23 seq=28 decrypted successfully 🔒
+[DATA] Device 23 seq=28 batch=8 vals=[24.55, 25.63, 27.96]... 🔒✓
+[ACK] Sent ACK for seq=28 to device 23 ✓
+[DECRYPT] Device 22 seq=28 decrypted successfully 🔒
+[DATA] Device 22 seq=28 batch=2 vals=[20.13, 25.46] 🔒✓
+[ACK] Sent ACK for seq=28 to device 22 ✓
+[DECRYPT] Device 23 seq=29 decrypted successfully 🔒
+[DATA] Device 23 seq=29 batch=3 vals=[29.06, 24.31, 28.14] 🔒✓
+[ACK] Sent ACK for seq=29 to device 23 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=29 decrypted successfully 🔒
+[DATA] Device 22 seq=29 batch=8 vals=[21.22, 26.94, 27.99]... 🔒✓
+[ACK] Sent ACK for seq=29 to device 22 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 23 seq=30 decrypted successfully 🔒
+[DATA] Device 23 seq=30 batch=9 vals=[24.45, 26.15, 24.8]... 🔒✓
+[ACK] Sent ACK for seq=30 to device 23 ✓
+[DECRYPT] Device 22 seq=30 decrypted successfully 🔒
+[DATA] Device 22 seq=30 batch=9 vals=[23.14, 24.5, 29.13]... 🔒✓
+[ACK] Sent ACK for seq=30 to device 22 ✓
+[DECRYPT] Device 23 seq=31 decrypted successfully 🔒
+[DATA] Device 23 seq=31 batch=10 vals=[23.56, 25.69, 29.54]... 🔒✓
+[ACK] Sent ACK for seq=31 to device 23 ✓
+[DECRYPT] Device 22 seq=31 decrypted successfully 🔒
+[DATA] Device 22 seq=31 batch=4 vals=[27.91, 24.56, 21.2]... 🔒✓
+[ACK] Sent ACK for seq=31 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=32 decrypted successfully 🔒
+[DATA] Device 23 seq=32 batch=5 vals=[21.86, 23.83, 22.51]... 🔒✓
+[ACK] Sent ACK for seq=32 to device 23 ✓
+[DECRYPT] Device 22 seq=32 decrypted successfully 🔒
+[DATA] Device 22 seq=32 batch=3 vals=[20.89, 21.95, 23.34] 🔒✓
+[ACK] Sent ACK for seq=32 to device 22 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=33 decrypted successfully 🔒
+[DATA] Device 22 seq=33 batch=8 vals=[20.52, 29.61, 20.11]... 🔒✓
+[ACK] Sent ACK for seq=33 to device 22 ✓
+[DECRYPT] Device 23 seq=33 decrypted successfully 🔒
+[DATA] Device 23 seq=33 batch=3 vals=[24.43, 28.45, 28.94] 🔒✓
+[ACK] Sent ACK for seq=33 to device 23 ✓
+[DECRYPT] Device 23 seq=34 decrypted successfully 🔒
+[DATA] Device 23 seq=34 batch=9 vals=[24.41, 23.52, 26.22]... 🔒✓
+[ACK] Sent ACK for seq=34 to device 23 ✓
+[DECRYPT] Device 22 seq=34 decrypted successfully 🔒
+[DATA] Device 22 seq=34 batch=2 vals=[26.32, 26.9] 🔒✓
+[ACK] Sent ACK for seq=34 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=35 decrypted successfully 🔒
+[DATA] Device 23 seq=35 batch=9 vals=[24.1, 21.74, 29.5]... 🔒✓
+[ACK] Sent ACK for seq=35 to device 23 ✓
+[DECRYPT] Device 22 seq=35 decrypted successfully 🔒
+[DATA] Device 22 seq=35 batch=8 vals=[29.47, 22.54, 29.41]... 🔒✓
+[ACK] Sent ACK for seq=35 to device 22 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=36 decrypted successfully 🔒
+[DATA] Device 23 seq=36 batch=5 vals=[29.58, 29.52, 21.01]... 🔒✓
+[ACK] Sent ACK for seq=36 to device 23 ✓
+[DECRYPT] Device 22 seq=36 decrypted successfully 🔒
+[DATA] Device 22 seq=36 batch=4 vals=[24.03, 28.09, 25.28]... 🔒✓
+[ACK] Sent ACK for seq=36 to device 22 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 23 seq=37 decrypted successfully 🔒
+[DATA] Device 23 seq=37 batch=3 vals=[29.6, 22.96, 21.96] 🔒✓
+[ACK] Sent ACK for seq=37 to device 23 ✓
+[DECRYPT] Device 22 seq=37 decrypted successfully 🔒
+[DATA] Device 22 seq=37 batch=3 vals=[23.5, 28.88, 21.46] 🔒✓
+[ACK] Sent ACK for seq=37 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=38 decrypted successfully 🔒
+[DATA] Device 22 seq=38 batch=5 vals=[26.42, 25.43, 21.55]... 🔒✓
+[ACK] Sent ACK for seq=38 to device 22 ✓
+[DECRYPT] Device 23 seq=38 decrypted successfully 🔒
+[DATA] Device 23 seq=38 batch=7 vals=[22.97, 28.66, 28.41]... 🔒✓
+[ACK] Sent ACK for seq=38 to device 23 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=39 decrypted successfully 🔒
+[DATA] Device 22 seq=39 batch=9 vals=[21.52, 23.1, 27.22]... 🔒✓
+[ACK] Sent ACK for seq=39 to device 22 ✓
+[DECRYPT] Device 23 seq=39 decrypted successfully 🔒
+[DATA] Device 23 seq=39 batch=7 vals=[23.43, 25.11, 26.89]... 🔒✓
+[ACK] Sent ACK for seq=39 to device 23 ✓
+[DECRYPT] Device 22 seq=40 decrypted successfully 🔒
+[DATA] Device 22 seq=40 batch=6 vals=[29.03, 23.56, 22.69]... 🔒✓
+[ACK] Sent ACK for seq=40 to device 22 ✓
+[DECRYPT] Device 23 seq=40 decrypted successfully 🔒
+[DATA] Device 23 seq=40 batch=1 vals=[26.37] 🔒✓
+[ACK] Sent ACK for seq=40 to device 23 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=41 decrypted successfully 🔒
+[DATA] Device 22 seq=41 batch=10 vals=[24.25, 20.79, 28.71]... 🔒✓
+[ACK] Sent ACK for seq=41 to device 22 ✓
+[DECRYPT] Device 23 seq=41 decrypted successfully 🔒
+[DATA] Device 23 seq=41 batch=7 vals=[21.49, 27.7, 23.33]... 🔒✓
+[ACK] Sent ACK for seq=41 to device 23 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 22 seq=42 decrypted successfully 🔒
+[DATA] Device 22 seq=42 batch=7 vals=[25.55, 20.92, 21.24]... 🔒✓
+[ACK] Sent ACK for seq=42 to device 22 ✓
+[DECRYPT] Device 23 seq=42 decrypted successfully 🔒
+[DATA] Device 23 seq=42 batch=9 vals=[27.39, 26.59, 21.51]... 🔒✓
+[ACK] Sent ACK for seq=42 to device 23 ✓
+[DECRYPT] Device 22 seq=43 decrypted successfully 🔒
+[DATA] Device 22 seq=43 batch=2 vals=[22.69, 28.07] 🔒✓
+[ACK] Sent ACK for seq=43 to device 22 ✓
+[DECRYPT] Device 23 seq=43 decrypted successfully 🔒
+[DATA] Device 23 seq=43 batch=3 vals=[29.81, 24.77, 27.31] 🔒✓
+[ACK] Sent ACK for seq=43 to device 23 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 22 seq=44 decrypted successfully 🔒
+[DATA] Device 22 seq=44 batch=7 vals=[25.89, 24.11, 22.59]... 🔒✓
+[ACK] Sent ACK for seq=44 to device 22 ✓
+[DECRYPT] Device 23 seq=44 decrypted successfully 🔒
+[DATA] Device 23 seq=44 batch=9 vals=[25.48, 27.63, 28.37]... 🔒✓
+[ACK] Sent ACK for seq=44 to device 23 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=45 decrypted successfully 🔒
+[DATA] Device 23 seq=45 batch=6 vals=[21.83, 20.12, 23.75]... 🔒✓
+[ACK] Sent ACK for seq=45 to device 23 ✓
+[DECRYPT] Device 22 seq=45 decrypted successfully 🔒
+[DATA] Device 22 seq=45 batch=2 vals=[21.2, 20.52] 🔒✓
+[ACK] Sent ACK for seq=45 to device 22 ✓
+[DECRYPT] Device 22 seq=46 decrypted successfully 🔒
+[DATA] Device 22 seq=46 batch=1 vals=[29.03] 🔒✓
+[ACK] Sent ACK for seq=46 to device 22 ✓
+[DECRYPT] Device 23 seq=46 decrypted successfully 🔒
+[DATA] Device 23 seq=46 batch=10 vals=[23.45, 21.08, 28.8]... 🔒✓
+[ACK] Sent ACK for seq=46 to device 23 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 23 seq=47 decrypted successfully 🔒
+[DATA] Device 23 seq=47 batch=3 vals=[25.02, 20.73, 20.99] 🔒✓
+[ACK] Sent ACK for seq=47 to device 23 ✓
+[DECRYPT] Device 22 seq=47 decrypted successfully 🔒
+[DATA] Device 22 seq=47 batch=10 vals=[25.58, 20.23, 26.4]... 🔒✓
+[ACK] Sent ACK for seq=47 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=48 decrypted successfully 🔒
+[DATA] Device 23 seq=48 batch=4 vals=[25.27, 22.57, 26.52]... 🔒✓
+[ACK] Sent ACK for seq=48 to device 23 ✓
+[DECRYPT] Device 22 seq=48 decrypted successfully 🔒
+[DATA] Device 22 seq=48 batch=3 vals=[24.3, 23.39, 22.46] 🔒✓
+[ACK] Sent ACK for seq=48 to device 22 ✓
+[DECRYPT] Device 23 seq=49 decrypted successfully 🔒
+[DATA] Device 23 seq=49 batch=3 vals=[29.48, 29.04, 28.42] 🔒✓
+[ACK] Sent ACK for seq=49 to device 23 ✓
+[DECRYPT] Device 22 seq=49 decrypted successfully 🔒
+[DATA] Device 22 seq=49 batch=1 vals=[28.95] 🔒✓
+[ACK] Sent ACK for seq=49 to device 22 ✓
+[DECRYPT] Device 23 seq=50 decrypted successfully 🔒
+[DATA] Device 23 seq=50 batch=3 vals=[28.32, 29.16, 20.76] 🔒✓
+[ACK] Sent ACK for seq=50 to device 23 ✓
+[DECRYPT] Device 22 seq=50 decrypted successfully 🔒
+[DATA] Device 22 seq=50 batch=4 vals=[29.15, 28.41, 26.0]... 🔒✓
+[ACK] Sent ACK for seq=50 to device 22 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=51 decrypted successfully 🔒
+[DATA] Device 23 seq=51 batch=3 vals=[26.09, 29.12, 29.58] 🔒✓
+[ACK] Sent ACK for seq=51 to device 23 ✓
+[DECRYPT] Device 22 seq=51 decrypted successfully 🔒
+[DATA] Device 22 seq=51 batch=5 vals=[20.43, 29.6, 24.22]... 🔒✓
+[ACK] Sent ACK for seq=51 to device 22 ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 23 seq=52 decrypted successfully 🔒
+[DATA] Device 23 seq=52 batch=2 vals=[27.75, 22.39] 🔒✓
+[ACK] Sent ACK for seq=52 to device 23 ✓
+[DECRYPT] Device 22 seq=52 decrypted successfully 🔒
+[DATA] Device 22 seq=52 batch=5 vals=[23.02, 27.72, 25.01]... 🔒✓
+[ACK] Sent ACK for seq=52 to device 22 ✓
+[DECRYPT] Device 23 seq=53 decrypted successfully 🔒
+[DATA] Device 23 seq=53 batch=8 vals=[22.31, 27.0, 22.55]... 🔒✓
+[ACK] Sent ACK for seq=53 to device 23 ✓
+[DECRYPT] Device 22 seq=53 decrypted successfully 🔒
+[DATA] Device 22 seq=53 batch=6 vals=[28.75, 21.84, 24.59]... 🔒✓
+[ACK] Sent ACK for seq=53 to device 22 ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=54 decrypted successfully 🔒
+[DATA] Device 23 seq=54 batch=10 vals=[21.2, 28.55, 23.92]... 🔒✓
+[ACK] Sent ACK for seq=54 to device 23 ✓
+[DECRYPT] Device 22 seq=54 decrypted successfully 🔒
+[DATA] Device 22 seq=54 batch=7 vals=[24.52, 26.11, 25.68]... 🔒✓
+[ACK] Sent ACK for seq=54 to device 22 ✓
+[DECRYPT] Device 23 seq=55 decrypted successfully 🔒
+[DATA] Device 23 seq=55 batch=5 vals=[29.67, 28.64, 29.31]... 🔒✓
+[ACK] Sent ACK for seq=55 to device 23 ✓
+[DECRYPT] Device 22 seq=55 decrypted successfully 🔒
+[DATA] Device 22 seq=55 batch=8 vals=[23.5, 23.8, 22.02]... 🔒✓
+[ACK] Sent ACK for seq=55 to device 22 ✓
+[DECRYPT] Device 23 seq=56 decrypted successfully 🔒
+[DATA] Device 23 seq=56 batch=6 vals=[21.12, 26.71, 20.1]... 🔒✓
+[ACK] Sent ACK for seq=56 to device 23 ✓
+[DECRYPT] Device 22 seq=56 decrypted successfully 🔒
+[DATA] Device 22 seq=56 batch=2 vals=[22.16, 29.91] 🔒✓
+[ACK] Sent ACK for seq=56 to device 22 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[MONITOR] Clients: 2 online, 0 offline
+[DECRYPT] Device 23 seq=57 decrypted successfully 🔒
+[DATA] Device 23 seq=57 batch=8 vals=[21.39, 26.1, 21.12]... 🔒✓
+[ACK] Sent ACK for seq=57 to device 23 ✓
+[DECRYPT] Device 22 seq=57 decrypted successfully 🔒
+[DATA] Device 22 seq=57 batch=1 vals=[25.39] 🔒✓
+[ACK] Sent ACK for seq=57 to device 22 ✓
+[DECRYPT] Device 23 seq=58 decrypted successfully 🔒
+[DATA] Device 23 seq=58 batch=5 vals=[23.62, 26.83, 28.78]... 🔒✓
+[ACK] Sent ACK for seq=58 to device 23 ✓
+[DECRYPT] Device 22 seq=58 decrypted successfully 🔒
+[DATA] Device 22 seq=58 batch=3 vals=[23.63, 29.3, 28.47] 🔒✓
+[ACK] Sent ACK for seq=58 to device 22 ✓
+[DECRYPT] Device 22 seq=59 decrypted successfully 🔒
+[DATA] Device 22 seq=59 batch=3 vals=[21.13, 20.96, 24.63] 🔒✓
+[ACK] Sent ACK for seq=59 to device 22 ✓
+[DECRYPT] Device 23 seq=59 decrypted successfully 🔒
+[DATA] Device 23 seq=59 batch=2 vals=[20.53, 28.89] 🔒✓
+[ACK] Sent ACK for seq=59 to device 23 ✓
+[HEARTBEAT] Device 22 seq=0 (fixed, NOT retransmitted) ✓
+[HEARTBEAT] Device 23 seq=0 (fixed, NOT retransmitted) ✓
+[DECRYPT] Device 23 seq=60 decrypted successfully 🔒
+[DATA] Device 23 seq=60 batch=4 vals=[20.7, 22.19, 20.61]... 🔒✓
+[ACK] Sent ACK for seq=60 to device 23 ✓
+[DECRYPT] Device 22 seq=60 decrypted successfully 🔒
+[DATA] Device 22 seq=60 batch=10 vals=[23.18, 24.03, 27.03]... 🔒✓
+[ACK] Sent ACK for seq=60 to device 22 ✓
+[DECRYPT] Device 22 seq=61 decrypted successfully 🔒
+[DATA] Device 22 seq=61 batch=2 vals=[24.32, 22.64] 🔒✓
+[ACK] Sent ACK for seq=61 to device 22 ✓
+[DECRYPT] Device 23 seq=61 decrypted successfully 🔒
+[DATA] Device 23 seq=61 batch=7 vals=[25.55, 20.12, 29.8]... 🔒✓
+[ACK] Sent ACK for seq=61 to device 23 ✓
+[MONITOR] Clients: 2 online, 0 offline
+
+[SERVER] Shutting down...
+
+=== Server Statistics ===
+Total packets received: 162
+Unique data packets: 120
+Data packets (including duplicates): 120
+Heartbeats received: 40
+Data duplicates: 0
+Heartbeat duplicates (should be 0 now): 0
+Gaps detected: 0
+ACKs sent: 120
+ACKs resent (due to ACK loss): 0
+Checksum successes: 162
+Checksum failures: 0
+Decrypted packets: 120
+Decryption failures: 0
+Final client status: 2 online, 0 offline
+Duplicate rate: 0.00%
+Checksum success rate: 100.0%
+Decryption success rate: 100.0%
+✓ No sequence gaps detected - all unique packets received in order
+[SORT] Created server_log_sorted.csv with 162 packets.

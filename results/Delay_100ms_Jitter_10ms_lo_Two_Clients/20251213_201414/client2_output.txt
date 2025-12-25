@@ -1,0 +1,232 @@
+[CLIENT] Sensor 23 starting...
+[CONFIG] Initial RTO=2000ms, MIN_RTO=1500ms, Window=20
+[CONFIG] MaxRetries=2, Loss Tolerance=5.0%
+[CONFIG] Heartbeat uses fixed seq=0
+[CONFIG] Checksum validation enabled
+[CONFIG] Simple XOR encryption enabled 🔒
+[CONFIG] ACK loss tolerance: System accepts 5.0% loss
+[INFO] With 5% bidirectional loss, expect ~9.75% apparent loss (5% data + 5% ACK)
+[INIT] Sent initial registration packet
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 10 readings (seq=2) 🔒
+[RTT] Measured=214.6ms, Estimated=214.6ms, RTO=1500ms
+[ACK] Received for seq=2 🔒✓
+[DATA] Sent 3 readings (seq=3) 🔒
+[RTT] Measured=204.9ms, Estimated=213.4ms, RTO=1500ms
+[ACK] Received for seq=3 🔒✓
+[DATA] Sent 7 readings (seq=4) 🔒
+[RTT] Measured=200.5ms, Estimated=211.8ms, RTO=1500ms
+[ACK] Received for seq=4 🔒✓
+[DATA] Sent 4 readings (seq=5) 🔒
+[HEARTBEAT] seq=0 (fixed)
+[RTT] Measured=195.0ms, Estimated=209.7ms, RTO=1500ms
+[ACK] Received for seq=5 🔒✓
+[DATA] Sent 8 readings (seq=6) 🔒
+[RTT] Measured=211.7ms, Estimated=209.9ms, RTO=1500ms
+[ACK] Received for seq=6 🔒✓
+[DATA] Sent 1 readings (seq=7) 🔒
+[RTT] Measured=201.6ms, Estimated=208.9ms, RTO=1500ms
+[ACK] Received for seq=7 🔒✓
+[DATA] Sent 9 readings (seq=8) 🔒
+[HEARTBEAT] seq=0 (fixed)
+[RTT] Measured=222.0ms, Estimated=210.5ms, RTO=1500ms
+[ACK] Received for seq=8 🔒✓
+[DATA] Sent 7 readings (seq=9) 🔒
+[RTT] Measured=215.6ms, Estimated=211.2ms, RTO=1500ms
+[ACK] Received for seq=9 🔒✓
+[DATA] Sent 9 readings (seq=10) 🔒
+[RTT] Measured=196.9ms, Estimated=209.4ms, RTO=1500ms
+[ACK] Received for seq=10 🔒✓
+[DATA] Sent 7 readings (seq=11) 🔒
+[HEARTBEAT] seq=0 (fixed)
+[RTT] Measured=204.8ms, Estimated=208.8ms, RTO=1500ms
+[ACK] Received for seq=11 🔒✓
+[DATA] Sent 4 readings (seq=12) 🔒
+[RTT] Measured=189.9ms, Estimated=206.4ms, RTO=1500ms
+[ACK] Received for seq=12 🔒✓
+[DATA] Sent 2 readings (seq=13) 🔒
+[RTT] Measured=205.9ms, Estimated=206.4ms, RTO=1500ms
+[ACK] Received for seq=13 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 5 readings (seq=14) 🔒
+[RTT] Measured=199.7ms, Estimated=205.5ms, RTO=1500ms
+[ACK] Received for seq=14 🔒✓
+[DATA] Sent 8 readings (seq=15) 🔒
+[RTT] Measured=192.5ms, Estimated=203.9ms, RTO=1500ms
+[ACK] Received for seq=15 🔒✓
+[DATA] Sent 2 readings (seq=16) 🔒
+[RTT] Measured=204.5ms, Estimated=204.0ms, RTO=1500ms
+[ACK] Received for seq=16 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 5 readings (seq=17) 🔒
+[RTT] Measured=208.2ms, Estimated=204.5ms, RTO=1500ms
+[ACK] Received for seq=17 🔒✓
+[DATA] Sent 10 readings (seq=18) 🔒
+[RTT] Measured=192.6ms, Estimated=203.0ms, RTO=1500ms
+[ACK] Received for seq=18 🔒✓
+[DATA] Sent 5 readings (seq=19) 🔒
+[RTT] Measured=214.5ms, Estimated=204.5ms, RTO=1500ms
+[ACK] Received for seq=19 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 8 readings (seq=20) 🔒
+[RTT] Measured=197.6ms, Estimated=203.6ms, RTO=1500ms
+[ACK] Received for seq=20 🔒✓
+[DATA] Sent 4 readings (seq=21) 🔒
+[RTT] Measured=199.4ms, Estimated=203.1ms, RTO=1500ms
+[ACK] Received for seq=21 🔒✓
+[DATA] Sent 7 readings (seq=22) 🔒
+[RTT] Measured=209.4ms, Estimated=203.9ms, RTO=1500ms
+[ACK] Received for seq=22 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 8 readings (seq=23) 🔒
+[RTT] Measured=204.0ms, Estimated=203.9ms, RTO=1500ms
+[ACK] Received for seq=23 🔒✓
+[DATA] Sent 6 readings (seq=24) 🔒
+[RTT] Measured=197.5ms, Estimated=203.1ms, RTO=1500ms
+[ACK] Received for seq=24 🔒✓
+[DATA] Sent 3 readings (seq=25) 🔒
+[RTT] Measured=202.4ms, Estimated=203.0ms, RTO=1500ms
+[ACK] Received for seq=25 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 10 readings (seq=26) 🔒
+[RTT] Measured=193.3ms, Estimated=201.8ms, RTO=1500ms
+[ACK] Received for seq=26 🔒✓
+[DATA] Sent 1 readings (seq=27) 🔒
+[RTT] Measured=205.2ms, Estimated=202.2ms, RTO=1500ms
+[ACK] Received for seq=27 🔒✓
+[DATA] Sent 8 readings (seq=28) 🔒
+[RTT] Measured=219.3ms, Estimated=204.4ms, RTO=1500ms
+[ACK] Received for seq=28 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 3 readings (seq=29) 🔒
+[RTT] Measured=202.3ms, Estimated=204.1ms, RTO=1500ms
+[ACK] Received for seq=29 🔒✓
+[DATA] Sent 9 readings (seq=30) 🔒
+[RTT] Measured=203.3ms, Estimated=204.0ms, RTO=1500ms
+[ACK] Received for seq=30 🔒✓
+[DATA] Sent 10 readings (seq=31) 🔒
+[RTT] Measured=199.0ms, Estimated=203.4ms, RTO=1500ms
+[ACK] Received for seq=31 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 5 readings (seq=32) 🔒
+[RTT] Measured=194.6ms, Estimated=202.3ms, RTO=1500ms
+[ACK] Received for seq=32 🔒✓
+[DATA] Sent 3 readings (seq=33) 🔒
+[RTT] Measured=207.0ms, Estimated=202.9ms, RTO=1500ms
+[ACK] Received for seq=33 🔒✓
+[DATA] Sent 9 readings (seq=34) 🔒
+[RTT] Measured=194.9ms, Estimated=201.9ms, RTO=1500ms
+[ACK] Received for seq=34 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 9 readings (seq=35) 🔒
+[RTT] Measured=190.2ms, Estimated=200.4ms, RTO=1500ms
+[ACK] Received for seq=35 🔒✓
+[DATA] Sent 5 readings (seq=36) 🔒
+[RTT] Measured=201.9ms, Estimated=200.6ms, RTO=1500ms
+[ACK] Received for seq=36 🔒✓
+[DATA] Sent 3 readings (seq=37) 🔒
+[RTT] Measured=200.2ms, Estimated=200.5ms, RTO=1500ms
+[ACK] Received for seq=37 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 7 readings (seq=38) 🔒
+[RTT] Measured=203.3ms, Estimated=200.9ms, RTO=1500ms
+[ACK] Received for seq=38 🔒✓
+[DATA] Sent 7 readings (seq=39) 🔒
+[RTT] Measured=214.7ms, Estimated=202.6ms, RTO=1500ms
+[ACK] Received for seq=39 🔒✓
+[DATA] Sent 1 readings (seq=40) 🔒
+[RTT] Measured=207.8ms, Estimated=203.3ms, RTO=1500ms
+[ACK] Received for seq=40 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 7 readings (seq=41) 🔒
+[RTT] Measured=201.3ms, Estimated=203.0ms, RTO=1500ms
+[ACK] Received for seq=41 🔒✓
+[DATA] Sent 9 readings (seq=42) 🔒
+[RTT] Measured=206.1ms, Estimated=203.4ms, RTO=1500ms
+[ACK] Received for seq=42 🔒✓
+[DATA] Sent 3 readings (seq=43) 🔒
+[RTT] Measured=200.7ms, Estimated=203.1ms, RTO=1500ms
+[ACK] Received for seq=43 🔒✓
+[HEARTBEAT] seq=0 (fixed)
+[DATA] Sent 9 readings (seq=44) 🔒
+[RTT] Measured=202.2ms, Estimated=203.0ms, RTO=1500ms
+[ACK] Received for seq=44 🔒✓
+[DATA] Sent 6 readings (seq=45) 🔒
+[RTT] Measured=197.6ms, Estimated=202.3ms, RTO=1500ms
+[ACK] Received for seq=45 🔒✓
+[DATA] Sent 10 readings (seq=46) 🔒
+[RTT] Measured=198.5ms, Estimated=201.8ms, RTO=1500ms
+[ACK] Received for seq=46 🔒✓
+[DATA] Sent 3 readings (seq=47) 🔒
+[HEARTBEAT] seq=0 (fixed)
+[RTT] Measured=204.3ms, Estimated=202.1ms, RTO=1500ms
+[ACK] Received for seq=47 🔒✓
+[DATA] Sent 4 readings (seq=48) 🔒
+[RTT] Measured=197.7ms, Estimated=201.6ms, RTO=1500ms
+[ACK] Received for seq=48 🔒✓
+[DATA] Sent 3 readings (seq=49) 🔒
+[RTT] Measured=209.3ms, Estimated=202.5ms, RTO=1500ms
+[ACK] Received for seq=49 🔒✓
+[DATA] Sent 3 readings (seq=50) 🔒
+[HEARTBEAT] seq=0 (fixed)
+[RTT] Measured=189.7ms, Estimated=200.9ms, RTO=1500ms
+[ACK] Received for seq=50 🔒✓
+[DATA] Sent 3 readings (seq=51) 🔒
+[RTT] Measured=193.5ms, Estimated=200.0ms, RTO=1500ms
+[ACK] Received for seq=51 🔒✓
+[DATA] Sent 2 readings (seq=52) 🔒
+[RTT] Measured=196.1ms, Estimated=199.5ms, RTO=1500ms
+[ACK] Received for seq=52 🔒✓
+[DATA] Sent 8 readings (seq=53) 🔒
+[HEARTBEAT] seq=0 (fixed)
+[RTT] Measured=196.1ms, Estimated=199.1ms, RTO=1500ms
+[ACK] Received for seq=53 🔒✓
+[DATA] Sent 10 readings (seq=54) 🔒
+[RTT] Measured=194.4ms, Estimated=198.5ms, RTO=1500ms
+[ACK] Received for seq=54 🔒✓
+[DATA] Sent 5 readings (seq=55) 🔒
+[RTT] Measured=201.5ms, Estimated=198.9ms, RTO=1500ms
+[ACK] Received for seq=55 🔒✓
+[DATA] Sent 6 readings (seq=56) 🔒
+[HEARTBEAT] seq=0 (fixed)
+[RTT] Measured=190.9ms, Estimated=197.9ms, RTO=1500ms
+[ACK] Received for seq=56 🔒✓
+[DATA] Sent 8 readings (seq=57) 🔒
+[RTT] Measured=200.2ms, Estimated=198.2ms, RTO=1500ms
+[ACK] Received for seq=57 🔒✓
+[DATA] Sent 5 readings (seq=58) 🔒
+[RTT] Measured=197.7ms, Estimated=198.1ms, RTO=1500ms
+[ACK] Received for seq=58 🔒✓
+[DATA] Sent 2 readings (seq=59) 🔒
+[HEARTBEAT] seq=0 (fixed)
+[RTT] Measured=211.8ms, Estimated=199.8ms, RTO=1500ms
+[ACK] Received for seq=59 🔒✓
+[DATA] Sent 4 readings (seq=60) 🔒
+[RTT] Measured=203.2ms, Estimated=200.2ms, RTO=1500ms
+[ACK] Received for seq=60 🔒✓
+[DATA] Sent 7 readings (seq=61) 🔒
+[RTT] Measured=200.7ms, Estimated=200.3ms, RTO=1500ms
+[ACK] Received for seq=61 🔒✓
+
+[CLIENT] Shutting down...
+
+=== Client Statistics ===
+Total packets sent: 60
+Encrypted packets: 60
+ACKs received: 60
+Retransmissions: 0
+Timeouts (gave up): 0
+Accepted losses (within tolerance): 0
+False timeouts: 0
+Premature timeouts: 0
+RTT measurements: 60
+Heartbeats sent: 20
+Checksum failures: 0
+Average RTT: 199.6ms
+Final RTO: 1500ms
+Delivery efficiency: 100.0%
+Network packet loss rate: 0.0%
+Unrecovered packet loss rate: 0.0%
+Retransmission rate: 0.0%
+✓ System operating within 5.0% loss tolerance
+Recent success rate: 100.0%
